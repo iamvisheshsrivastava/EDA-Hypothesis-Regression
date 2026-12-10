@@ -84,3 +84,7 @@ Dropping the matching file into each project's `data/` folder (and pointing the 
 ## License
 
 [MIT](LICENSE)
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup steps, and check issues labeled [`good first issue`](https://github.com/iamvisheshsrivastava/EDA-Hypothesis-Regression/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) if you want a place to start.
